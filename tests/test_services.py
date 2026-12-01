@@ -14,6 +14,7 @@ from app import services
         (0, "K", "C", -273.15),
         (-40, "C", "F", -40.0),  # el único punto donde °C y °F coinciden
         (25, "C", "C", 25.0),
+        (37, "C", "K", 310.15),  # temperatura corporal
     ],
 )
 def test_conversiones_conocidas(valor, de, a, esperado):
